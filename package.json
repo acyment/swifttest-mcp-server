@@ -24,6 +24,9 @@
     "url": "https://github.com/acyment/swifttest-mcp-server/issues"
   },
   "homepage": "https://github.com/acyment/swifttest-mcp-server#readme",
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "dev": "bun --watch src/server.ts",
     "typecheck": "bunx tsc --noEmit",
@@ -31,7 +34,8 @@
     "start": "bun dist/server.mjs",
     "test": "bun test",
     "clean": "rm -rf dist",
-    "prepublishOnly": "bun run clean && bun run build"
+    "prepublishOnly": "bun run clean && bun run build",
+    "prepack": "bun run build"
   },
   "main": "dist/server.mjs",
   "module": "dist/server.mjs",
@@ -63,6 +67,8 @@
   },
   "overrides": {
     "zod": "3.23.8",
-    "@modelcontextprotocol/sdk>zod": "3.23.8"
+    "@modelcontextprotocol/sdk": {
+      "zod": "3.23.8"
+    }
   }
 }
