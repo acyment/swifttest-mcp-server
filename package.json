@@ -1,0 +1,31 @@
+{
+  "name": "swifttest-mcp-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "packageManager": "bun@1.2.23",
+  "scripts": {
+    "dev": "bun --watch src/server.ts",
+    "typecheck": "bunx tsc --noEmit",
+    "build": "bunx vite build",
+    "start": "bun dist/server.mjs",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.17.5",
+    "zod": "3.23.8"
+  },
+  "devDependencies": {
+    "@swc/core": "^1.13.19",
+    "@types/bun": "^1.2.22",
+    "@types/node": "^24.5.2",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.7",
+    "vite-plugin-swc": "^0.0.2"
+  },
+  "overrides": {
+    "zod": "3.23.8",
+    "@modelcontextprotocol/sdk>zod": "3.23.8"
+  }
+}
