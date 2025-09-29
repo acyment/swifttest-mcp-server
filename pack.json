@@ -1,0 +1,53 @@
+vite v7.1.7 building for production...
+transforming...
+✓ 1 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/server.mjs  3.98 kB │ gzip: 1.54 kB │ map: 0.24 kB
+✓ built in 97ms
+[
+  {
+    "id": "swifttest-mcp-server@0.1.0",
+    "name": "swifttest-mcp-server",
+    "version": "0.1.0",
+    "size": 4954,
+    "unpackedSize": 11512,
+    "shasum": "bc617d1b14a5fae158e12ec045ffab1e2e923d89",
+    "integrity": "sha512-jM9meRTedK3YKPoqGybnIWXOBVFEom087TCEXpzFnY2737+/z/0TMub/iqSXFujWk3NM0uVcbdZsu+wG0MeqOQ==",
+    "filename": "swifttest-mcp-server-0.1.0.tgz",
+    "files": [
+      {
+        "path": "LICENSE",
+        "size": 1091,
+        "mode": 420
+      },
+      {
+        "path": "README.md",
+        "size": 4146,
+        "mode": 420
+      },
+      {
+        "path": "bin/swifttest-mcp-server",
+        "size": 380,
+        "mode": 493
+      },
+      {
+        "path": "dist/server.mjs",
+        "size": 3979,
+        "mode": 420
+      },
+      {
+        "path": "dist/server.mjs.map",
+        "size": 239,
+        "mode": 420
+      },
+      {
+        "path": "package.json",
+        "size": 1677,
+        "mode": 420
+      }
+    ],
+    "entryCount": 6,
+    "bundled": []
+  }
+]
