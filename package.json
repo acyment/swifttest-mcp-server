@@ -1,17 +1,54 @@
 {
   "name": "swifttest-mcp-server",
   "version": "0.1.0",
-  "private": true,
+  "private": false,
+  "description": "An MCP (Model Context Protocol) server exposing a `swift-test` tool to run `swift test` in a given package directory.",
   "type": "module",
   "license": "MIT",
   "packageManager": "bun@1.2.23",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "swift",
+    "swift-package",
+    "swift-test",
+    "bun",
+    "cli",
+    "server"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/acyment/swifttest-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/acyment/swifttest-mcp-server/issues"
+  },
+  "homepage": "https://github.com/acyment/swifttest-mcp-server#readme",
   "scripts": {
     "dev": "bun --watch src/server.ts",
     "typecheck": "bunx tsc --noEmit",
     "build": "bunx vite build",
     "start": "bun dist/server.mjs",
-    "test": "bun test"
+    "test": "bun test",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "bun run clean && bun run build"
   },
+  "main": "dist/server.mjs",
+  "module": "dist/server.mjs",
+  "exports": {
+    ".": {
+      "import": "./dist/server.mjs"
+    }
+  },
+  "bin": {
+    "swifttest-mcp-server": "bin/swifttest-mcp-server"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.17.5",
     "zod": "3.23.8"
